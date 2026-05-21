@@ -1,0 +1,406 @@
+export default function CreditRepairProsWebsite() {
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Header */}
+      <header className="sticky top-0 z-50 bg-black/90 backdrop-blur border-b border-yellow-500/10">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="text-2xl font-bold">
+            The <span className="text-yellow-400">Credit Repair</span> Pros
+          </div>
+
+          <button className="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold px-6 py-3 rounded-2xl transition-all shadow-lg shadow-yellow-500/20">
+            Get Started
+          </button>
+        </div>
+      </header>
+      {/* Hero Section */}
+      <section className="relative overflow-hidden border-b border-yellow-600/30">
+        <div className="absolute inset-0 bg-gradient-to-br from-yellow-500/10 via-black to-black"></div>
+        <div className="relative max-w-7xl mx-auto px-6 py-28 text-center">
+          <div className="inline-block px-4 py-2 border border-yellow-500 rounded-full text-yellow-400 text-sm mb-6 tracking-wide uppercase">
+            Australia-Wide Credit Repair Specialists
+          </div>
+
+          <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
+            The <span className="text-yellow-400">Credit Repair</span> Pros
+          </h1>
+
+          <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10 leading-relaxed">
+            Helping Australians repair their credit history, remove unfair listings,
+            and rebuild financial confidence with professional support.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button className="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold px-8 py-4 rounded-2xl text-lg transition-all shadow-lg shadow-yellow-500/20">
+              Book Free Consultation
+            </button>
+
+            <button className="border border-yellow-500 hover:bg-yellow-500/10 text-yellow-400 px-8 py-4 rounded-2xl text-lg transition-all">
+              Get Started Today
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="max-w-7xl mx-auto px-6 py-24">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold mb-4">
+            Our <span className="text-yellow-400">Services</span>
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto">
+            Tailored credit repair solutions designed to help you move forward financially.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[
+            {
+              title: "Default Removal",
+              desc: "Assist with disputing inaccurate, unfair or outdated default listings on your credit file.",
+            },
+            {
+              title: "Enquiry Removals",
+              desc: "Reduce excessive credit enquiries affecting borrowing power.",
+            },
+            {
+              title: "Court Judgment Removal",
+              desc: "Review and challenge outdated or incorrect court listings.",
+            },
+            {
+              title: "Debt Coaching",
+              desc: "Build long-term financial habits and regain control.",
+            },
+          ].map((service, index) => (
+            <div
+              key={index}
+              className="bg-zinc-900 border border-zinc-800 hover:border-yellow-500/50 rounded-3xl p-8 transition-all hover:-translate-y-1"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center mb-6">
+                <div className="w-6 h-6 bg-yellow-400 rounded-full"></div>
+              </div>
+
+              <h3 className="text-2xl font-semibold mb-4 text-yellow-400">
+                {service.title}
+              </h3>
+
+              <p className="text-gray-400 leading-relaxed">
+                {service.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* How It Works */}
+      <section className="bg-zinc-950 border-y border-yellow-500/10">
+        <div className="max-w-7xl mx-auto px-6 py-24">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">
+              How It <span className="text-yellow-400">Works</span>
+            </h2>
+            <p className="text-gray-400">
+              A simple process designed to get results.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                title: "Free Credit Review",
+                desc: "We review your credit file and discuss your financial goals and concerns.",
+              },
+              
+              
+
+              {
+                title: "Free Investigation Process",
+                desc: "We conduct an in-depth investigation process to determine whether there may have been any breaches of legislation when the negative listings were recorded on your credit file.",
+              },
+              {
+                title: "Outcome and Document Submission",
+                desc: "Upon completion of our investigation process, we assess your situation against our minimum criteria to determine if you qualify for our services. Following approval, we proceed with submitting necessary documents to relevant companies, credit reporting agencies, ombudsmen, or courts as required, aiming to achieve a favorable outcome.",
+              },
+            ].map((step, index) => (
+              <div key={index} className="text-center relative">
+                <div className="w-20 h-20 mx-auto rounded-full bg-yellow-500 text-black text-2xl font-bold flex items-center justify-center mb-6 shadow-lg shadow-yellow-500/20">
+                  {index + 1}
+                </div>
+
+                <h3 className="text-xl font-semibold mb-3">{step.title}</h3>
+
+                <p className="text-gray-400 text-sm leading-relaxed">
+                  {step.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Stats */}
+      <section className="max-w-6xl mx-auto px-6 py-24">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          {[
+            ["Fast", "Response Times"],
+            ["100%", "Confidential"],
+            ["AU", "Nationwide Support"],
+          ].map((stat, index) => (
+            <div
+              key={index}
+              className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8"
+            >
+              <div className="text-4xl font-bold text-yellow-400 mb-3">
+                {stat[0]}
+              </div>
+              <div className="text-gray-400">{stat[1]}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="bg-zinc-950 border-y border-yellow-500/10">
+        <div className="max-w-7xl mx-auto px-6 py-24">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">
+              Client <span className="text-yellow-400">Success Stories</span>
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              "Job well done... I’m so happy with how quick & efficient they were... If your looking to get your credit wiped clean, then contact these guys... both very professional, helpful & there to answer all my questions & help me with my claim... I will definitely be telling all my family & friends to use their services if & when they need their credit cleaned...!!!",
+              "The Credit Pro team have done an amazing job what a relief to have a default removed an a clean file. I can’t thank them enough. Would highly recommend them for the services they provide well done 👍🥂",
+              "Our case manager Hope was amazing, she helped us get through it. Any questions we had she was very helpful. I would recommend to anyone.",
+            ].map((quote, index) => (
+              <div
+                key={index}
+                className="bg-black border border-zinc-800 rounded-3xl p-10"
+              >
+                <p className="text-lg text-gray-300 leading-relaxed mb-6">
+                  “{quote}”
+                </p>
+
+                <div className="text-yellow-400 font-semibold">
+                  Verified Client
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="max-w-5xl mx-auto px-6 py-24">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold mb-4">
+            Frequently Asked <span className="text-yellow-400">Questions</span>
+          </h2>
+        </div>
+
+        <div className="space-y-6">
+          {[
+            [
+              "How long does credit repair take?",
+              "Every situation is different, however many clients begin seeing improvements within 30 days.",
+            ],
+            [
+              "Can you remove defaults?",
+              "Where listings are inaccurate, unfair or outdated, we can assist with disputes and reviews.",
+            ],
+            [
+              "Is the consultation free?",
+              "Yes, we offer a free initial consultation to review your situation.",
+            ],
+          ].map((faq, index) => (
+            <div
+              key={index}
+              className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8"
+            >
+              <h3 className="text-xl font-semibold text-yellow-400 mb-3">
+                {faq[0]}
+              </h3>
+
+              <p className="text-gray-400 leading-relaxed">{faq[1]}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Contact CTA */}
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-yellow-500/10 to-black"></div>
+
+        <div className="relative max-w-4xl mx-auto px-6 py-24 text-center">
+          <h2 className="text-5xl font-bold mb-6">
+            Start Your Credit Journey Today
+          </h2>
+
+          <p className="text-gray-300 text-lg mb-10">
+            Reach out for a confidential consultation and begin rebuilding your financial future.
+          </p>
+
+          <div className="bg-zinc-900 border border-yellow-500/20 rounded-3xl p-8 inline-block">
+            <div className="text-gray-400 mb-2">Contact Us</div>
+            <div className="text-yellow-400 text-xl font-semibold">
+              thecreditrepairpros@outlook.com
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get Started Form */}
+      <section className="max-w-6xl mx-auto px-6 py-24">
+        <div className="text-center mb-16">
+          <h2 className="text-5xl font-bold mb-4">
+            Get <span className="text-yellow-400">Started</span>
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto">
+            Complete the form below to begin your confidential credit review process.
+          </p>
+        </div>
+
+        <form className="bg-zinc-900 border border-yellow-500/10 rounded-3xl p-8 md:p-12 space-y-10">
+          <div>
+            <h3 className="text-2xl font-semibold text-yellow-400 mb-6">
+              Personal Information
+            </h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div>
+                <label className="block mb-2 text-sm text-gray-400">First Name</label>
+                <input type="text" placeholder="First Name" className="w-full bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              </div>
+
+              <div>
+                <label className="block mb-2 text-sm text-gray-400">Middle Name</label>
+                <input type="text" placeholder="Middle Name" className="w-full bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              </div>
+
+              <div>
+                <label className="block mb-2 text-sm text-gray-400">Last Name</label>
+                <input type="text" placeholder="Last Name" className="w-full bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 className="text-2xl font-semibold text-yellow-400 mb-6">
+              Enquiry Details
+            </h3>
+
+            <div className="space-y-6">
+              <div>
+                <label className="block mb-3 text-sm text-gray-400">Enquiry Type</label>
+                <div className="flex flex-wrap gap-6">
+                  <label className="flex items-center gap-2">
+                    <input type="radio" name="enquiry" /> Individual / Personal
+                  </label>
+                  <label className="flex items-center gap-2">
+                    <input type="radio" name="enquiry" /> Company
+                  </label>
+                  <label className="flex items-center gap-2">
+                    <input type="radio" name="enquiry" /> Broker
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <label className="block mb-2 text-sm text-gray-400">Date of Birth</label>
+                <div className="grid grid-cols-3 gap-4">
+                  <input type="text" placeholder="DD" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+                  <input type="text" placeholder="MM" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+                  <input type="text" placeholder="YYYY" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+                </div>
+              </div>
+
+              <div>
+                <label className="block mb-3 text-sm text-gray-400">Gender</label>
+                <div className="flex gap-6">
+                  <label className="flex items-center gap-2">
+                    <input type="radio" name="gender" /> Male
+                  </label>
+                  <label className="flex items-center gap-2">
+                    <input type="radio" name="gender" /> Female
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 className="text-2xl font-semibold text-yellow-400 mb-6">
+              Current Address
+            </h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <input type="text" placeholder="Started typing your address" className="md:col-span-2 bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              <input type="text" placeholder="City" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              <input type="text" placeholder="State" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              <input type="text" placeholder="Post Code" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+            </div>
+
+            <div className="mt-6">
+              <label className="flex items-center gap-3 text-gray-300">
+                <input type="checkbox" />
+                Lived at address for LESS than 3 years
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <h3 className="text-2xl font-semibold text-yellow-400 mb-6">
+              Contact Information
+            </h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <input type="email" placeholder="Email Address" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+              <input type="tel" placeholder="Mobile Number" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+            </div>
+          </div>
+
+          <div>
+            <label className="block mb-2 text-sm text-gray-400">Proof of ID Type</label>
+            <select className="w-full bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white">
+              <option>Select ID Type</option>
+              <option>Driver Licence</option>
+              <option>Passport</option>
+              <option>Medicare Card</option>
+            </select>
+          </div>
+
+          <div className="space-y-6 text-sm text-gray-300 leading-relaxed">
+            <label className="flex items-start gap-3">
+              <input type="checkbox" className="mt-1" />
+              <span>
+                I confirm that I am providing my details only. If I have provided document details above, I consent to my information being matched with the document issuer or official issuer via third party systems for the purpose of verifying my identity.
+              </span>
+            </label>
+
+            <label className="flex items-start gap-3">
+              <input type="checkbox" className="mt-1" />
+              <span>
+                Upon checking this box, I confirm that I have read and agree to all of Credit Repair Pro's Terms and Conditions.
+              </span>
+            </label>
+          </div>
+
+          <div>
+            <label className="block mb-2 text-sm text-gray-400">Date / Time</label>
+            <input type="datetime-local" className="bg-black border border-zinc-700 rounded-2xl px-4 py-4 text-white" />
+          </div>
+
+          <button className="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-lg py-5 rounded-2xl transition-all shadow-lg shadow-yellow-500/20">
+            Submit Application
+          </button>
+        </form>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-zinc-800 py-8 text-center text-gray-500 text-sm">
+        © 2026 The Credit Repair Pros. All rights reserved.
+      </footer>
+    </div>
+  )
+}
